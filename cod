@@ -1,0 +1,11 @@
+n = int(input())
+a = []
+
+for x in range(n):
+    d = float(input())
+    a.append(d)
+
+a.remove(max(a))
+a.remove(min(a))
+
+print(sum(a))
